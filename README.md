@@ -4,13 +4,11 @@
 
 Code and resources associated with the study:
 
-**Inferring metabolic and therapeutic connections across musculoskeletal disorders using global burden analysis and Mendelian randomization**
-
 MetabOsteo is a publicly available interactive web platform for exploring genetic and therapeutic connections between metabolic traits and musculoskeletal disorders. The platform provides searchable associations, interactive visualizations, and downloadable outputs from Mendelian randomization (MR), linkage disequilibrium score regression (LDSC), drug-target MR, and colocalization analyses.
 
 **Web platform:** https://metabosteo.ffz-bio.cn/
 
-<img width="800" height="600" alt="MetabOsteo platform" src="https://github.com/user-attachments/assets/940f3a8c-86c3-4717-97a3-12c5f8abb15a" />
+<img width="1200" height="600" alt="MetabOsteo platform" src="https://github.com/user-attachments/assets/940f3a8c-86c3-4717-97a3-12c5f8abb15a" />
 
 ## Repository Contents
 
