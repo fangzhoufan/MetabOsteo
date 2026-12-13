@@ -168,16 +168,6 @@ if(T){
     dplyr::filter(category=='XIII Diseases of the musculoskeletal system and connective tissue (M13_)') |>
     dplyr::mutate(samplesize=num_cases+num_controls) 
   
-  dat1_1<-dat |>
-    dplyr::filter(exposure=='CTEP') |>
-    dplyr::filter(outcome %in% finngen$phenocode[1:80])  
-  dat1_2<-dat |>
-    dplyr::filter(exposure=='CTEP') |>
-    dplyr::filter(outcome %in% finngen$phenocode[81:234]) 
-  
-  
-  dat2<-dat |>
-    dplyr::filter(!exposure=='CTEP') 
   
   result1_1 <- IVW_fix_random(dat1_1,other_method = c("mr_weighted_median", 
                                                 'mr_grip',
