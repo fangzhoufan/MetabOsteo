@@ -8,7 +8,7 @@ MetabOsteo is a publicly available interactive web platform for exploring geneti
 
 **Web platform:** https://metabosteo.ffz-bio.cn/
 
-<img width="1200" height="600" alt="MetabOsteo platform" src="https://github.com/user-attachments/assets/940f3a8c-86c3-4717-97a3-12c5f8abb15a" />
+<img width="1000" height="600" alt="MetabOsteo platform" src="https://github.com/user-attachments/assets/940f3a8c-86c3-4717-97a3-12c5f8abb15a" />
 
 ## Repository Contents
 
