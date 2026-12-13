@@ -69,7 +69,7 @@ if(T){
       gene_col = "Target_Gene",
       type1 = 'quant',
       type2 = 'cc',
-      100000,matched_row$samplesize[1],
+      matched_row$samplesize[1],
       n_cores = 1, 
       show_progress = TRUE,
       plot = T,
